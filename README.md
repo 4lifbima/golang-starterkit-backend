@@ -2,10 +2,6 @@
 
 REST API sederhana berbasis Go (Golang) yang menyediakan informasi dan dokumentasi panduan dasar mengenai pengembangan backend menggunakan konten statis (tanpa database, tanpa CRUD, dan tanpa framework eksternal).
 
-Acuan spesifikasi proyek:
-- `PRD.md` — kebutuhan fungsional dan spesifikasi endpoint.
-- `RULE.md` — aturan pengembangan dan struktur proyek.
-
 ## Teknologi
 
 Proyek ini hanya menggunakan **Go Standard Library**:
